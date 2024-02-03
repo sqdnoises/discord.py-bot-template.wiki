@@ -1,4 +1,4 @@
-# Wiki Page
+# Wiki
 Welcome to the **discord.py-bot-template** wiki!
 <br>
 This wiki holds every information needed to know while making a bot.
