@@ -1,7 +1,9 @@
-# Wiki
-Welcome to the **discord.py-bot-template** wiki!
+<div align="center">
+
+<h1>Wiki</h1>
+Welcome to the <strong>discord.py-bot-template</strong> wiki!
 <br>
-This wiki holds every information needed to know while making a bot.
+This wiki holds information that might needed to know while making a Discord bot.
 
 You can create a template of this repository and use this template for your own bots aswell.
 
