@@ -16,25 +16,25 @@ This Wiki page shows you how to install python on your device.
 ## On Windows 10 <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Windows_logo_-_2012_%28dark_blue%29.svg" alt="Windows 10" height="16">/11 <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" alt="Windows 11" height="16">
 Head to [**Python downloads** <img src="https://python.org/favicon.ico" alt="Python" height="12">](https://python.org/downloads) and click the big yellow `Download Python 3.x.x` button.
 
-![python.org downloads page](images/installing%20python/python.org%20downloads%20page.png)
+![python.org downloads page](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/python.org%20downloads%20page.png)
 
 An installer for the latest version of **Python <img src="https://python.org/favicon.ico" alt="Python" height="12">** must have been downloaded:
 
-![python installer file downloaded](images/installing%20python/python%20installer%20file%20downloaded.png)
+![python installer file downloaded](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/python%20installer%20file%20downloaded.png)
 
 Open the download file and this window will pop up.
 
-![python installer window](images/installing%20python/python%20installer%20window.png)
+![python installer window](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/python%20installer%20window.png)
 
 Make sure to check `Add python.exe to PATH`.
 
-![add python.exe to path](images/installing%20python/add%20python.exe%20to%20path.png)
+![add python.exe to path](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/add%20python.exe%20to%20path.png)
 
 **NOTE:** *It is not neessary to check `Use admin privilages when installing py.exe` but if you do have admin privileges, it's recommended to use it.*
 
 Wait for Python to install (might take a few minutes) and finally you will see this:
 
-![python setup was successful](images/installing%20python/setup%20was%20successful.png)
+![python setup was successful](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/setup%20was%20successful.png)
 
 **NOTE:** *If you see `DISABLE PATH LENGTH LIMIT` and you have administrator priviliges, it is highly advised you disable the path length limit.*
 
@@ -47,13 +47,13 @@ If you are on Windows 11 <img src="https://upload.wikimedia.org/wikipedia/common
 <br>
 If you are on Windows 10 <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Windows_logo_-_2012_%28dark_blue%29.svg" alt="Windows 10" height="12"> and you don't have the `Windows Terminal` app installed, search for `Command Prompt` in the start menu.
 
-![start menu terminal search](images/installing%20python/checking%20that%20python%20is%20installed/start%20menu%20terminal%20search.png)
+![start menu terminal search](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/checking%20that%20python%20is%20installed/start%20menu%20terminal%20search.png)
 
 **NOTE:** *Use `Command Prompt` if you're on Windows 10 <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Windows_logo_-_2012_%28dark_blue%29.svg" alt="Windows 10" height="12"> and don't have `Windows Terminal` installed.*
 
 A black box will appear just like this one:
 
-![terminal window](images/installing%20python/checking%20that%20python%20is%20installed/terminal%20window.png)
+![terminal window](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/checking%20that%20python%20is%20installed/terminal%20window.png)
 
 Type the commands below in the `Terminal` or `Command Prompt` window and press enter to check `python`'s and Python's package manager `pip`'s version so we are sure that Python is installed correctly.
 
@@ -64,7 +64,7 @@ pip -V
 
 It should show their versions like this:
 
-![checking python and pip](images/installing%20python/checking%20that%20python%20is%20installed/checking%20python%20and%20pip.png)
+![checking python and pip](https://raw.githubusercontent.com/sqdnoises/discord.py-bot-template/main/images/installing%20python/checking%20that%20python%20is%20installed/checking%20python%20and%20pip.png)
 
 If it does, Hurray! **You've installed Python <img src="https://python.org/favicon.ico" alt="Python" height="12"> correctly.**
 
