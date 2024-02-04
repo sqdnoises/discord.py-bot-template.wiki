@@ -1,2 +1,2 @@
-List of Pages in this Wiki:
-[]()
+### Wiki by:
+### <kbd><img src="https://github.com/sqdnoises/sqdnoises/blob/main/profile%20picture.png" alt="sqdnoises profile picture" height=48 style="border-radius:50%"></kbd> [sqdnoises](https://github.com/sqdnoises)
