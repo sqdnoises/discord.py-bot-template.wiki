@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Wiki</h1>
+<h1>Wiki Homepage</h1>
 Welcome to the <strong>discord.py-bot-template</strong> wiki!
 <br>
 This wiki holds information that might needed to know while making a Discord bot.
